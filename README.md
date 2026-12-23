@@ -176,5 +176,3 @@ Information Technology Student | Aspiring Data Analyst
 **Skills Applied:** SQL | SQLite | Database Design | Data Management
 
 ---
-
-*Developed as part of the Week 1 internship assignment to build practical foundations in SQL and relational database management.*
